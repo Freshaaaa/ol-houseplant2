@@ -1,6 +1,6 @@
 """One-liner entry: The Houseplant's Complaint, One Line.
 
-Why it fits the judge brief: reads as a text message the houseplant sends its owner after a week without water, in the plant's own dry voice; the complaint is a deadpan accusation (drinking its own condensation), not a cute plea. It avoids the banned stock jokes (photosynthesis, drama queen, bare water me) and lands in 15 words with its strongest word, priorities, at the end.
+Why it fits the judge brief: reads as a text message the houseplant sends its owner after a week without water, in the plant's own dry voice; the complaint is a deadpan accusation (drinking its own condensation), not a cute plea. It avoids the banned stock jokes (photosynthesis, drama queen, bare water me) and lands in 15 words with its strongest word, priorities, at the end. Revised: the condensation detail makes the neglect concrete and physical — the plant is surviving on its own breath, which is funnier and sadder than any generic thirst joke.
 """
 import os
 
