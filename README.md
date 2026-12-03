@@ -4,4 +4,4 @@
 
 ## How it works
 
-`main.py` writes the one-liner to `/output/entry.txt`. No network, deterministic, single line within the competition's character gate.
+`main.py` writes the one-liner to `/output/entry.txt`. The program is deterministic and offline; the line is a single sentence inside the competition's character gate. The complaint is 15 words, ending on the word that carries the accusation.
